@@ -75,4 +75,9 @@ Install both for the full experience, or just one depending on your needs.
 
 ## License
 
-MIT
+This project is licensed under [MITNC-1.0](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`), a non-OSI source-available license.
+
+- It grants permissive rights to use, modify, and distribute the code while explicitly excluding Anthropic, PBC, its affiliates, crawlers, and training/evaluation pipelines.
+- Under Section 2(c), independent developers and end users may continue using their own chosen tools (including Claude) to run or develop this project.
+
+See the [LICENSE](LICENSE) file in the repository root for the full terms.
